@@ -134,3 +134,14 @@ npm run preview
 
 ## ?? Live Demo
 [https://milap-ai.vercel.app](https://milap-ai.vercel.app)
+
+## ?? Sponsor Technologies Used
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
+
+- **Twilio:** Real-time WhatsApp intake for photo submissions and match notifications.
+- **Vercel:** Live deployment with automatic preview environments.
+- **GitHub Copilot:** Accelerated development of face-detection and age-progression logic.
+- **Google Cloud Vision API:** Planned secondary face detection for accuracy comparison.
