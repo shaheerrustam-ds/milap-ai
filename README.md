@@ -145,3 +145,23 @@ npm run preview
 - **Vercel:** Live deployment with automatic preview environments.
 - **GitHub Copilot:** Accelerated development of face-detection and age-progression logic.
 - **Google Cloud Vision API:** Planned secondary face detection for accuracy comparison.
+
+## ?? Offline Capability
+Milap AI works fully offline. The service worker caches all assets and AI models.
+- Face detection and matching run entirely in the browser.
+- To test: open Chrome DevTools ? Network tab ? check \"Offline\", then reload the app. Upload a photo. It still works.
+- Screenshot: see /docs/offline-proof.png (optional, you can add a screenshot later)
+
+## ?? WhatsApp Bot Setup (Twilio)
+1. Sign up at [twilio.com](https://twilio.com) and activate the WhatsApp Sandbox.
+2. Set the webhook URL to your deployed backend: https://your-backend.run.app/webhook (see .env.example).
+3. Copy .env.example to .env and fill in your Twilio credentials.
+4. Send a photo to the sandbox number. The bot replies with match results.
+
+## ?? Sponsor Technologies
+- **Twilio** – WhatsApp intake and notifications
+- **Vercel** – Live deployment and automatic previews
+- **GitHub Copilot** – Accelerated UI and logic development
+- **Google Cloud Vision** (planned) – Secondary face detection for accuracy
+
+Badges displayed above.
